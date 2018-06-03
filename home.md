@@ -2,3 +2,4 @@
 
 * [[Screenshot gallery|screenshots]]
 * [[Sample maps to use|maps]]
+* [[Downloads|downloads]]
